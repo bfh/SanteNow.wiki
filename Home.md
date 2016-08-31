@@ -1,5 +1,13 @@
 Welcome to the SanteNow wiki!
 
+# Schwerpunkten :
+
++UI/UX (grosse Tachen)
++die Notfall Knopf System unabhangig behalten
++wen informiert sein muss (nur die unbeschäftigte Leute oder auch alle die Leute)
++von eine Hierarchie überlegen
++eine Warteliste.
+
 # User Story n°1
 
 **Wer** : Pflegeperson 
@@ -18,20 +26,12 @@ Welcome to the SanteNow wiki!
 
 **Wer** : Patient 
 
-** Was ** : Wunsch / Bedürfnissen
+**Was** : Wunsch / Bedürfnissen
 
 **Wo** : Tabletten neben das Bett
 
 **Wie** : Der Patient wählt zwichen verschiedene Optionen. Alle Bedürfnissen von Patien sind inkludiert.
 Man auch dort schreiben können. Die Tachentur muss einfach bleiben.
-
-# Schwerpunkten :
-
-+UI/UX (grosse Tachen)
-+die Notfall Knopf System unabhangig behalten
-+wen informiert sein muss (nur die unbeschäftigte Leute oder auch alle die Leute)
-+von eine Hierarchie überlegen
-+eine Warteliste.
 
 # Team :
 
