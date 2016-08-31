@@ -1,26 +1,38 @@
 Welcome to the SanteNow wiki!
 
-Wer : Pflegeperson 
+# User Story n°1
 
-Was : Signal bei Patientenwunsch
+**Wer** : Pflegeperson 
 
-Wo : Smartphone Applikation
+**Was** : Signal bei Patientenwunsch
 
-Wie : Nach eine Vibration zieht die applikation durch WLAN
+**Wo** : Smartphone Applikation
+
+**Wie** : Nach eine Vibration zieht die applikation durch WLAN
 - das Zimmer
 - das Bett
 - die Bedurfnisse, das Wunsch
 
 
-# Wer : Patient 
+# User story n°2
 
-# Was : Wunsch von Bedürfnissen
+**Wer** : Patient 
 
-# Wo : Tabletten neben das Bett
+** Was ** : Wunsch / Bedürfnissen
 
-# Wie : Der Patient wählt zwichen verschiedene Optionen. Alle Bedürfnissen von Patien sind inkludiert.
+**Wo** : Tabletten neben das Bett
+
+**Wie** : Der Patient wählt zwichen verschiedene Optionen. Alle Bedürfnissen von Patien sind inkludiert.
 Man auch dort schreiben können. Die Tachentur muss einfach bleiben.
 
 # Schwerpunkten :
 
-UI/UX (grosse Tachen), die Notfall Knopf System unabhangig behalten, wen informiert sein muss (nur die unbeschäftigte Leute oder auch alle die Leute), von eine Hierarchie überlegen, eine Warteliste.
++UI/UX (grosse Tachen)
++die Notfall Knopf System unabhangig behalten
++wen informiert sein muss (nur die unbeschäftigte Leute oder auch alle die Leute)
++von eine Hierarchie überlegen
++eine Warteliste.
+
+# Team :
+
+*Berivan Özdemir & Nicolas Houriet*
